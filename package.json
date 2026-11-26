@@ -1,0 +1,19 @@
+{
+  "name": "qa-automation-lab6",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота №6: Playwright, локатори та базові сценарії (Swag Labs)",
+  "scripts": {
+    "test": "playwright test",
+    "test:main": "playwright test --grep-invert @experiment",
+    "experiment:pause1000": "playwright test --grep @pause1000 --repeat-each=10 --project=chromium",
+    "experiment:wait": "playwright test --grep @autowait --repeat-each=10 --project=chromium",
+    "experiment:pause5000": "playwright test --grep @pause5000 --repeat-each=10 --project=chromium",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
