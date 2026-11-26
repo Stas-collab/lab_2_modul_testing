@@ -1,0 +1,16 @@
+{
+  "name": "qa-automation-lab7",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лабораторна робота №7: складні сценарії UI (форми, таблиці, діалоги, файли, вкладки, фрейми)",
+  "scripts": {
+    "test": "playwright test",
+    "test:variant": "playwright test variant1",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.49.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.6.0"
+  }
+}
